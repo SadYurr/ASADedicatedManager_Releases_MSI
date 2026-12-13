@@ -1,3 +1,5 @@
+## Version 3.8.2.6
+- **UPDATE:** Adjusted Map pool to match the Official ASA Cluster List.
 ## Version 3.8.2.5 FINAL-RELEASE NOTE
 - **FIX: RCON could bind to an unusable local IP (Tailscale / link-local), breaking RCON features**
   - **Problem reported by users:**
