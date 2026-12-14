@@ -1,4 +1,5 @@
-## Version 3.8.2.6
+## Version 3.8.3.0
+- **UPDATE:** Added an RCON tab with server connection settings, a built-in command terminal, quick commands, and Keep Alive behavior.
 - **UPDATE:** Adjusted Map pool to match the Official ASA Cluster List.
 ## Version 3.8.2.5 FINAL-RELEASE NOTE
 - **FIX: RCON could bind to an unusable local IP (Tailscale / link-local), breaking RCON features**
