@@ -1,3 +1,8 @@
+## Version 3.8.4.0 FINAL-RELEASE NOTE
+- **ENHANCEMENTS: Batch server and API updates**
+  - Renamed **Update All** to **Update All Servers**.
+  - Added **Update All API** to install or update the ARK Server API across all open server tabs.
+  - Running servers are stopped for the API update and restarted afterward; servers that were already stopped remain stopped.
 ## Version 3.8.3.0 FINAL-RELEASE NOTE
 - **ENHANCEMENTS: Built-in RCON terminal**
   - Added an RCON tab between Server Management and Backups.
@@ -4917,4 +4922,5 @@ Reach out to the discord for assistance. We're here to help! 🤝
 - Moved the mod storage file to use the server folder rather than the application. You will need to add the mods again if you are coming from version 1.4.0.1 
 - Added release notes. 
 - Under development: ConfigOverrideItemCraftingCosts
+
 
