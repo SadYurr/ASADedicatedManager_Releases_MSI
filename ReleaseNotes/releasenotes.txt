@@ -1,3 +1,7 @@
+## Version 3.8.5.0 FINAL-RELEASE NOTE
+- **ENHANCEMENTS: RCON command history and batch update button styling**
+  - The **Update All API** button now uses the same visual template and style as **Update All Servers**.
+  - The RCON command box now recalls submitted commands with the Up and Down arrow keys; pressing Down past the newest command restores the text you were entering.
 ## Version 3.8.4.0 FINAL-RELEASE NOTE
 - **ENHANCEMENTS: Batch server and API updates**
   - Renamed **Update All** to **Update All Servers**.
@@ -4922,5 +4926,6 @@ Reach out to the discord for assistance. We're here to help! 🤝
 - Moved the mod storage file to use the server folder rather than the application. You will need to add the mods again if you are coming from version 1.4.0.1 
 - Added release notes. 
 - Under development: ConfigOverrideItemCraftingCosts
+
 
 
