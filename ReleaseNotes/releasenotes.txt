@@ -1,5 +1,9 @@
-## Version 3.8.3.0
-- **UPDATE:** Added an RCON tab with server connection settings, a built-in command terminal, quick commands, and Keep Alive behavior.
+## Version 3.8.3.0 FINAL-RELEASE NOTE
+- **ENHANCEMENTS: Built-in RCON terminal**
+  - Added an RCON tab between Server Management and Backups.
+  - Connect using the server address, RCON port, and admin password.
+  - Run commands in the built-in terminal, with shortcuts for ListPlayers, SaveWorld, ServerChat, and DoExit.
+  - The Keep Alive option keeps RCON connected while switching tabs; when unchecked, leaving the tab disconnects.
 - **UPDATE:** Adjusted Map pool to match the Official ASA Cluster List.
 ## Version 3.8.2.5 FINAL-RELEASE NOTE
 - **FIX: RCON could bind to an unusable local IP (Tailscale / link-local), breaking RCON features**
@@ -4913,3 +4917,4 @@ Reach out to the discord for assistance. We're here to help! 🤝
 - Moved the mod storage file to use the server folder rather than the application. You will need to add the mods again if you are coming from version 1.4.0.1 
 - Added release notes. 
 - Under development: ConfigOverrideItemCraftingCosts
+
