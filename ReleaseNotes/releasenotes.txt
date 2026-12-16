@@ -1,3 +1,7 @@
+## Version 3.8.6.0 FINAL-RELEASE NOTE
+- **FIX: Server and cache update checks now use SteamCMD's current public info API first**
+  - Added fallback to the manager's existing info endpoint if the direct SteamCMD API is unavailable.
+  - This fixes update checks receiving an empty `status: failed` response from the old proxy.
 ## Version 3.8.5.0 FINAL-RELEASE NOTE
 - **ENHANCEMENTS: RCON command history and batch update button styling**
   - The **Update All API** button now uses the same visual template and style as **Update All Servers**.
