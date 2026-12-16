@@ -1,3 +1,8 @@
+## Version 3.8.6.2 FINAL-RELEASE NOTE
+- **FIX: Keep displayed server versions tied to actual server logs**
+  - The manager no longer replaces a server's last reported version with the official version based only on a matching Steam manifest.
+  - On startup, the displayed local version is restored from the server log when available; without a log, it displays as unverified rather than copying the official version.
+  - Status messages distinguish an old last-reported version from current Steam files.
 ## Version 3.8.6.1 FINAL-RELEASE NOTE
 - **FIX: Server update status now follows the actual ARK game version**
   - Compares the server's reported version with the official version as well as the Steam manifest, avoiding incorrect up-to-date and update-required messages.
