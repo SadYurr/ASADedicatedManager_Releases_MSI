@@ -1,3 +1,7 @@
+## Version 3.8.6.5 FINAL-RELEASE NOTE
+- **FEATURE: Refresh mod dates before server start**
+  - Added a Mods page toggle to run the existing CurseForge mod-date refresh before launching a server.
+  - The refresh only updates mod metadata; it does not download or install mod files. If the refresh fails, server startup continues.
 ## Version 3.8.6.3 FINAL-RELEASE NOTE
 - **FIX: Use the manager's current SteamCMD information service first**
   - Update checks now query the owner-hosted API first, with the public SteamCMD info endpoint as fallback.
