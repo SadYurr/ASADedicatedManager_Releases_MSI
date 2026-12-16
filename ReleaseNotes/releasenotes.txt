@@ -1,3 +1,7 @@
+## Version 3.8.6.1 FINAL-RELEASE NOTE
+- **FIX: Server update status now follows the actual ARK game version**
+  - Compares the server's reported version with the official version as well as the Steam manifest, avoiding incorrect up-to-date and update-required messages.
+  - Shows when a running server needs a restart to load files that are already updated, and refreshes stale version labels for stopped servers whose files are current.
 ## Version 3.8.6.0 FINAL-RELEASE NOTE
 - **FIX: Server and cache update checks now use SteamCMD's current public info API first**
   - Added fallback to the manager's existing info endpoint if the direct SteamCMD API is unavailable.
