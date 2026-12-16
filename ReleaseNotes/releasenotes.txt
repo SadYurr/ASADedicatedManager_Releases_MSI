@@ -1,3 +1,6 @@
+## Version 3.8.6.3 FINAL-RELEASE NOTE
+- **FIX: Use the manager's current SteamCMD information service first**
+  - Update checks now query the owner-hosted API first, with the public SteamCMD info endpoint as fallback.
 ## Version 3.8.6.2 FINAL-RELEASE NOTE
 - **FIX: Keep displayed server versions tied to actual server logs**
   - The manager no longer replaces a server's last reported version with the official version based only on a matching Steam manifest.
