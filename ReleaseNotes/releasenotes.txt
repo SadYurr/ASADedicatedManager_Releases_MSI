@@ -1,3 +1,6 @@
+## Version 3.8.6.6 FINAL-RELEASE NOTE
+- **FIX: Show the mod refresh toggle on every server panel**
+  - The toggle now appears directly beneath **Update Mod Dates** on each server's Mods page and preserves the surrounding layout.
 ## Version 3.8.6.5 FINAL-RELEASE NOTE
 - **FEATURE: Refresh mod dates before server start**
   - Added a Mods page toggle to run the existing CurseForge mod-date refresh before launching a server.
