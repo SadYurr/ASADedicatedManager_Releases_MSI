@@ -1,3 +1,15 @@
+## Version 3.8.6.7 FINAL-RELEASE NOTE
+- **RCON**
+  - Updated connection handling to serialize commands, bound connection attempts and avoid replaying commands after a timeout.
+  - Retained the terminal, Keep Alive option and command history. Confirmed shutdown commands now disable crash monitoring for the tracked server before sending.
+- **Steam updates**
+  - Updated Steam manifest validation and retry handling. Failed checks no longer report the installation as current.
+  - Added shutdown verification before copying updates to tracked server profiles.
+- **Maps**
+  - Updated Genesis and Dragontopia default map handling to preserve existing saves.
+- **Fork**
+  - Kept the SadYurr update repository and the Update All Servers and Update All API controls.
+
 ## Version 3.8.6.6 FINAL-RELEASE NOTE
 - **FIX: Show the mod refresh toggle on every server panel**
   - The toggle now appears directly beneath **Update Mod Dates** on each server's Mods page and preserves the surrounding layout.
