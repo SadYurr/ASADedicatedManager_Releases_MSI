@@ -1,3 +1,8 @@
+## Version 3.8.6.9 FINAL-RELEASE NOTE
+- **FEATURE: Sync plugins across loaded servers**
+  - Added **Sync Plugins** on the main window to copy ArkApi plugins from one open server tab to the others.
+  - The `.dll` and Plugin Info files are always copied. Extra files such as `config.json` are copied only when selected, so destination configs can stay unchanged.
+  - Running destination servers are skipped because their plugin files are locked.
 ## Version 3.8.6.8 FINAL-RELEASE NOTE
 - **Parallel batch operations**
   - Start, stop, restart, update and API update actions now run across open server tabs concurrently.
